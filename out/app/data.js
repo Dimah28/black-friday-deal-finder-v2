@@ -8,7 +8,7 @@
 // Store links are the store's own search for the product name, so the shopper
 // lands on the live listing at that store and can verify the price before buying.
 
-export const CHECKED_AT = "28 Nov 2026, 01:20 WIB";
+export const CHECKED_AT = "28 Nov 2026, 00:40 WIB";
 export const SOURCES = {
   beebulletin: { label: "BeeBulletin Black Friday tech deals, checked 27 Nov 2026", url: "https://beebulletin.com/black-friday-tech-deals/" },
   tradingview: { label: "TradingView / Benzinga Black Friday tech deals, 27 Nov 2026", url: "https://www.tradingview.com/news/benzinga:4abf2922c094b:0-black-friday-2026-tech-deals-airpods-pro-3-for-149-65-inch-tvs-for-228-and-laptops-under-450-at-major-retailers/" },
