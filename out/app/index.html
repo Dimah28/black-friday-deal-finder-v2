@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Deals — Real Black Friday Deals, Checked 28 Nov 2026</title>
+<meta name="description" content="34 real Black Friday and Cyber Monday deals, each with store, sale price, usual price, discount verdict and the source where its price was read. Checked 28 Nov 2026.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <div class="lamp" aria-hidden="true">&#9679;</div>
+    <div>
+      <h1>Lantern Deals</h1>
+      <p class="tag">Black Friday 2026 &middot; real deals only, checked by hand</p>
+    </div>
+  </div>
+  <p class="checked">Prices read <strong id="checked-at">28 Nov 2026</strong> &middot; Black Friday was 27 Nov &middot; Cyber Monday 30 Nov</p>
+</header>
+
+<section class="stats" id="stats" aria-label="Summary"></section>
+
+<section class="controls" aria-label="Find deals">
+  <input id="q" type="search" placeholder="Search deals — try &ldquo;AirPods&rdquo;, &ldquo;OLED&rdquo;, &ldquo;Dyson&rdquo;&hellip;" autocomplete="off">
+  <div class="chips" id="cats" role="group" aria-label="Category"></div>
+  <div class="row">
+    <label>Store
+      <select id="store">
+        <option value="">All stores</option>
+      </select>
+    </label>
+    <label>Min. discount
+      <select id="mindisc">
+        <option value="0">Any discount</option>
+        <option value="20">20% off or more</option>
+        <option value="30">30% off or more</option>
+        <option value="40">40% off or more</option>
+      </select>
+    </label>
+    <label>Sort by
+      <select id="sort">
+        <option value="pct">Biggest % off</option>
+        <option value="saved">Biggest $ saving</option>
+        <option value="price-asc">Price: low to high</option>
+        <option value="price-desc">Price: high to low</option>
+      </select>
+    </label>
+    <label class="realonly"><input type="checkbox" id="realonly"> Real deals only (&ge;30% off)</label>
+  </div>
+</section>
+
+<p class="meta" id="meta"></p>
+<main class="grid" id="grid"></main>
+<p class="empty" id="empty" hidden>No deals match. Loosen a filter — or try &ldquo;TV&rdquo;, &ldquo;vacuum&rdquo;, &ldquo;LEGO&rdquo;.</p>
+
+<section class="how">
+  <h2>How to read a verdict</h2>
+  <ul class="legend">
+    <li><span class="badge v-real">REAL DEAL</span> 40% off or more — a deep cut, buy it.</li>
+    <li><span class="badge v-solid">SOLID</span> 25–39% off — a genuine saving.</li>
+    <li><span class="badge v-mild">MILD</span> 15–24% off — a real cut, not a steal.</li>
+    <li><span class="badge v-skip">SKIP</span> under 15% off — barely a deal; we show it so you can see the trap.</li>
+  </ul>
+  <h2>How each price was checked</h2>
+  <p>Every deal on this page was found and its price read by the agent on <strong>28 Nov 2026</strong> in a retailer announcement, the retailer&rsquo;s own Black Friday page, or a deals roundup that names the store and its price. The source is named on every card. &ldquo;Was&rdquo; is the store&rsquo;s usual or list price as that source states it. Where a store states only the saving, the usual price is sale + saving. Deals whose usual price no source published were left out rather than guessed. Prices move hourly in Black Friday week — open the store link and confirm the live price before you buy.</p>
+  <h2>Sale windows</h2>
+  <table class="windows" id="windows"></table>
+  <h2>Sources</h2>
+  <ul class="sources" id="sources"></ul>
+  <p class="fine">Lantern Deals is an independent deal finder built for the make.fun Black Friday bounty. It is not affiliated with Amazon, Best Buy, Walmart, Target, B&amp;H Photo, or any brand shown. Product names and prices belong to their stores.</p>
+</section>
+
+<dialog id="detail" class="detail"></dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
